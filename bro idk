@@ -1,2 +1,4 @@
 !pip install jupyterlite-core
 !jupyter lite --version
+
+python -m pip install jupyterlite-core
